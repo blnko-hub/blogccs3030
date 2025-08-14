@@ -1,0 +1,64 @@
+body {
+    background-color: grey 200;
+}
+
+.topnav {
+    background-color: rgb(126, 236, 172);
+}
+
+h1 {
+    text-align: left;
+    font-family:monospace;
+    font-size: 50px;
+    padding-left: 30px;
+    
+
+}
+
+h2 {
+    text-align: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    padding-left: 100Px;
+    display: block;
+    margin: auto;
+    width: 100%;
+    
+}
+
+img[src="ads.jpg"] {
+    display: block;
+    margin: auto;
+    width: 20%;
+    padding-top: 20px;
+}
+
+img[src="BAGYO-LEON-1.webp"] {
+    display: block;
+    margin: auto;
+    padding-top: 20px;
+    width: 65%;
+
+}
+
+.main-content {
+    display:flex;
+    justify-content: center;
+    position: relative;
+}
+
+.right-ads {
+    position:absolute;
+    right: 0;
+    width: 300px;
+    padding-top: 300px;
+    top: 0;
+}
+
+p {
+    padding-left: 550px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
